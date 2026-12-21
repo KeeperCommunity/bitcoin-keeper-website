@@ -209,7 +209,7 @@ export default function Features() {
     },
     {
       title: "App and network controls",
-      subtitle: "Advanced controls for shared devices, testing and network selection",
+      subtitle: "Open More → Network settings for Server Settings (Electrum), Tor Settings and Network Type",
       icon: Network,
       features: [
         {

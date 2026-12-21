@@ -54,7 +54,7 @@ const guideSections = [
           "Preserve access to your separate signing keys. App recovery does not replace these backups.",
       },
       {
-        title: "Cloud Backup",
+        title: "Personal Cloud Backup",
         description:
           "Saves wallet configuration files. It does not replace your Recovery Key or signing-device backups.",
       },
@@ -79,7 +79,8 @@ const guideSections = [
     title: "What happens when wallet keys or rules change?",
     paragraphs: [
       "Keeper retains the previous configuration as an Archived Wallet after key or scheme changes. To use it, unarchive it first. Bitcoin sent to an old address still belongs to that older configuration and requires its original signing-key quorum.",
-      "Keep old keys and configuration backups until you have accounted for funds and any future payments to old addresses. Hiding a wallet is a separate visibility setting.",
+      "Keep old keys and configuration backups until you have accounted for funds and any future payments to old addresses.",
+      "Hiding a wallet only changes its visibility. To show it on Home again, open More → Manage Wallets, tap Show hidden wallets and choose Unhide for that wallet. Confirm in Keeper when prompted.",
     ],
   },
   {
@@ -89,7 +90,8 @@ const guideSections = [
     paragraphs: [
       "A dust attack can use a small bitcoin payment to try to link your addresses when you spend it with other coins. Keeper checks for potential dust using the payment amount and address history. Not every small incoming payment is dust. A full Dust Report also checks past transactions and can flag larger coins linked to potential dust activity.",
       "Keeper marks flagged coins Do Not Spend and excludes them from automatic coin selection. In Manage Coins, a Do Not Spend coin carries a label. If you choose one manually for a transaction, Keeper warns that spending it with other coins may reduce privacy.",
-      "To review a wallet, open its Wallet Settings and choose Dust Report, then Run Report. The report shows current Do Not Spend coins, Active Dust and Manually Marked Coins, Linked Coins and Past Dust Spends. You can also open Manage Coins, select a coin and choose Mark Spendable if you believe it was flagged by mistake, or Mark Do Not Spend to exclude a coin yourself. Review a coin’s history before changing its status.",
+      "To review a wallet, open its Wallet Settings and choose Dust Report, then Run Report. The report summarizes Do Not Spend coins and groups findings under Active Dust, Linked Coins and Past Dust Spends. Active Dust can include coins you marked Do Not Spend yourself.",
+      "In Manage Coins, select a coin and review its history. Choose Mark Spendable if you believe it was flagged by mistake, or Mark Do Not Spend to exclude it from automatic selection.",
       "Donate Dust is optional. From Manage Coins or a Dust Report with current Do Not Spend coins, it uses all current Do Not Spend coins in that wallet, including coins you marked manually and larger linked coins. Network fees are paid from those coins; the remainder is donated to Keeper. If their total cannot cover the fee and a donation amount, the transaction cannot proceed. Review the total and privacy impact before continuing.",
       "Donating multiple coins together can link their addresses on-chain. It does not erase existing on-chain links or guarantee anonymity. Keeping them Do Not Spend is also an option.",
     ],
@@ -141,7 +143,7 @@ export default function KeeperGuide() {
           backups you need to understand.
         </p>
         <p className="text-sm text-muted-foreground">
-          Updated <time dateTime="2026-10-06">6 October 2026</time>
+          Updated <time dateTime="2026-12-21">21 December 2026</time>
         </p>
         <a href="#ask-question" className={linkClassName}>
           Ask a Question
@@ -239,7 +241,8 @@ export default function KeeperGuide() {
             >
               release notes and direct Android downloads
             </a>
-            .
+            . If you installed Keeper through Google Play, update it there. If you
+            installed the APK directly, use the APK from the GitHub release to update.
           </p>
         </aside>
       </div>
