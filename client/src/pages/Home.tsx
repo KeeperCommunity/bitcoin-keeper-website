@@ -101,7 +101,7 @@ const testimonials = [
 const faqs = [
   ["Why is everything free now?", "Keeper transitioned to a community-led model. All features are available to everyone without a subscription."],
   ["Who maintains Keeper now?", "Independent developers and contributors. You can view them on GitHub."],
-  ["How can I support the project?", "You can send bitcoin directly from the Support Keeper section below or tip from Settings → Support the Developers in the app."],
+  ["How can I support the project?", "You can send bitcoin directly from the Support Keeper section above or tip in the app under More → Support the Developers."],
   ["Is Keeper regulated?", "Keeper is non-custodial and does not provide financial services."],
   ["Do you store my keys?", "Your hardware and software signing keys stay with their signing devices. The optional Server Key is stored on a Keeper server and works as one key in a Multi-Key Wallet. Keeper cannot spend your bitcoin with this key alone."],
 ];
@@ -424,7 +424,7 @@ export default function Home() {
                 Keeper is free, open-source and community-run. Voluntary tips and grants help fund development, maintenance and security work.
               </p>
               <p className="mt-5 text-[16px] leading-[1.55] text-secondary-foreground/75">
-                You can also support from inside Keeper. Open Settings and tap Support the Developers.
+                To tip in the app, open More and tap Support the Developers.
               </p>
               <p className="mt-6 text-sm text-secondary-foreground/55">
                 Keeper does not charge a donation fee. Your wallet may charge the normal Bitcoin network fee.
